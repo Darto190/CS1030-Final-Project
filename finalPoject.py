@@ -39,7 +39,7 @@ def organizePrices(pricesItemslist,organizedPricesList):
             else: 
                 break 
             nameListSpotFinder=listSpotFinder-1
-        organizedNameSpotFinder=organizedSpotFinder-1
+            organizedNameSpotFinder=organizedSpotFinder-1
 
 
         organizedPricesList.insert(organizedNameSpotFinder,pricesItemslist[nameListSpotFinder])
@@ -47,7 +47,7 @@ def organizePrices(pricesItemslist,organizedPricesList):
 
 
 
-pricesItemslist = ["dell",322,"asus",23,"hp",53,"ROG",32]
+pricesItemslist = ["dell",23,"asus",23,"hp",53,"ROG",32]
 budgetUpper= 100  
 budgetLower= 0 
 
