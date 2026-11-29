@@ -21,7 +21,33 @@ def priceRangeFilter(pricesItemslist,budgetUpper,budgetLower):
             listSpotFinder=listSpotFinder-2
             #this resets the list spot finder to account for the two things that were just removed from the list 
 
-pricesItemslist = ["dell",1,"asus",2,"hp",3,"ROG",4]
+def organizePrices(pricesItemslist,organizedPricesList):
+    organizedSpotFinder=-1
+    listSpotFinder=1
+    newListCount= len(pricesItemslist)//2
+    newListCount=newListCount-1
+    organizedPricesList.insert(0,pricesItemslist[0])
+    organizedPricesList.insert(1,pricesItemslist[1])
+    for count in range(newListCount):
+        listSpotFinder=listSpotFinder+2
+        organizedSpotFinder=1
+        while organizedSpotFinder < len(organizedPricesList):
+
+            if pricesItemslist[listSpotFinder] >= organizedPricesList[organizedSpotFinder]:
+                organizedSpotFinder = organizedSpotFinder + 2
+
+            else: 
+                break 
+            nameListSpotFinder=listSpotFinder-1
+        organizedNameSpotFinder=organizedSpotFinder-1
+
+
+        organizedPricesList.insert(organizedNameSpotFinder,pricesItemslist[nameListSpotFinder])
+        organizedPricesList.insert(organizedSpotFinder,pricesItemslist[listSpotFinder])
+
+
+
+pricesItemslist = ["dell",322,"asus",23,"hp",53,"ROG",32]
 budgetUpper= 100  
 budgetLower= 0 
 
@@ -29,5 +55,14 @@ priceRangeFilter(pricesItemslist,budgetUpper,budgetLower)
 
 
  
-for x in pricesItemslist:
+
+organizedPricesList=[]
+
+
+
+    
+    
+organizePrices(pricesItemslist,organizedPricesList)
+
+for x in organizedPricesList:
   print(x)
