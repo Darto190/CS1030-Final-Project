@@ -45,8 +45,8 @@ def organizePrices(pricesItemslist,organizedPricesList):
 
             else: 
                 break 
-            nameListSpotFinder=listSpotFinder-1
-            organizedNameSpotFinder=organizedSpotFinder-1
+        nameListSpotFinder=listSpotFinder-1
+        organizedNameSpotFinder=organizedSpotFinder-1
             #this finds the spot where the name and price needs to be inserted 
 
         organizedPricesList.insert(organizedNameSpotFinder,pricesItemslist[nameListSpotFinder])
@@ -58,14 +58,21 @@ def organizePrices(pricesItemslist,organizedPricesList):
 def outputList(organizedPricesList):
     pricePlacement=1
     itemPlacement=0
+    #this marks where the function should start in the list
     for count in range(len((organizedPricesList))//2):
-     
+     #this calculates ho many times the program should run
      print(organizedPricesList[itemPlacement],' ',organizedPricesList[pricePlacement])
-
+    #this prints the formated output
      pricePlacement=pricePlacement+2
      itemPlacement=itemPlacement+2
+    #this moves to the next spot in the list 
+pricesItemslist = ["dell",23,"asus",40,"hp",82,"ROG",10]
 
-pricesItemslist = ["dell",223,"asus",400,"hp",822,"ROG",12]
+
+
+
+
+
 budgetUpper= 100  
 budgetLower= 0 
 
