@@ -66,24 +66,23 @@ def outputList(organizedPricesList):
      pricePlacement=pricePlacement+2
      itemPlacement=itemPlacement+2
     #this moves to the next spot in the list 
-pricesItemslist = ["dell",23,"asus",40,"hp",82,"ROG",10]
 
 
 
-
-
-
-budgetUpper= 100  
-budgetLower= 0 
+pricesItemslist = []
+budgetUpper= int(input("Enter your uppper budget: "))  
+budgetLower= int(input("Enter your lower budget: "))  
+userContinueChoice = "y"
+while userContinueChoice == "y":
+    pricesItemslist.append(input("Enter your items name: "))
+    pricesItemslist.append(int(input("Enter your items price: ")))
+    userContinueChoice= input("would you like to add another item y/n:")
 
 organizedPricesList=[]
 
 priceRangeFilter(pricesItemslist,budgetUpper,budgetLower)
 
-
- 
 organizePrices(pricesItemslist,organizedPricesList)
-
 
 outputList(organizedPricesList)
 
